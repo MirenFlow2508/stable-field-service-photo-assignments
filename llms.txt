@@ -1,0 +1,19 @@
+# stable-field-service-photo-assignments
+
+> Run a stable field-service photo experiment with typed work orders and a rollback checklist.
+
+## What this repository proves
+
+User outcome: A typed work-order decision that keeps experiment bucketing stable across user resolution and follow-up routing.
+Use case: field-service-experiment
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url = "https://api.infrai.cc"`
+
+Infrai capabilities used: auth.user.get, flags.get_value
+Runnable entry points: see README.md
+Verification sources: `tests/test_field_service_split.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
